@@ -340,6 +340,7 @@
 .more button:hover{
     background-color: white;
     border: #8E51FF 2px solid;
+    color: #8E51FF;
 }
 .section4{
     background-color: #F7F5FF;
